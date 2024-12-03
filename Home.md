@@ -15,6 +15,8 @@
         <li><a href="https://app.powerbi.com/groups/me/reports/78ff9871-a0b9-4b1a-98cd-344c71c7dc2b/b7ad8ef91bd2b46ddb73?ctid=b61d4982-2acd-47e6-81e8-6b2c66e20b13&experience=power-bi" target="_blank">Painel de Pendentes de Execução</a></li>
         <li><a href="https://app.powerbi.com/groups/me/reports/99240ffb-279f-48bf-8453-6871f6588751/37e8f96027b0d3705eec?ctid=b61d4982-2acd-47e6-81e8-6b2c66e20b13&experience=power-bi" target="_blank">Painel de Insucessos de Execução</a></li>
         <li><a href="https://app.powerbi.com/groups/me/reports/cb360dbb-fe64-4644-ae66-a047947bfc55/362f205583eedc326c76?ctid=b61d4982-2acd-47e6-81e8-6b2c66e20b13&experience=power-bi" target="_blank">Painel de Reclamação de Entrega</a></li>
+        <li><a href="https://app.powerbi.com/groups/me/reports/e2fa0dbf-ca0c-49b7-b735-732d9b89c764/d6f77aac8d41591801ca?ctid=b61d4982-2acd-47e6-81e8-6b2c66e20b13&experience=power-bi" target="_blank">Painel de Análise de Perdas</a></li>
+
     </ul>
 </body>
 </html>
